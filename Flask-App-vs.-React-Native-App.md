@@ -1,0 +1,6 @@
+Originally, the app was going to be written as a React Native app using the Android framework. This proved difficult for a number of reasons:
+1. Configuring the Android development environment on a Windows machine was not intuitive. It required a week of testing and troubleshooting before a javascript app could be run successfully on an Android Emulator. As such, significant development time was lost.
+2. OAuth 2.0 authentication via a React Native app proved difficult, and there is little documentation on the subject. 
+3. Libraries used for React (client-server architecture) could not necessarily be used for React Native; writing code without vital libraries, in a 2 week timeframe, proved too difficult.
+
+Essentially, with more time, a mobile app could be developed. Given the limited time at hand, the team decided to pivot to a web based, Flask application. One team member was familiar with Flask/Python, there are more resources/examples available (including from official twitter developers), and within a short period of time, a significant amount of progress was made. 
