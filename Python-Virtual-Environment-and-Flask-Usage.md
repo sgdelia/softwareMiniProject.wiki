@@ -1,0 +1,1 @@
+The Flask framework is used for the mini project's front end. To run, initialize as specified in [this tutorial.](https://www.tutorialspoint.com/flask/flask_application.htm)

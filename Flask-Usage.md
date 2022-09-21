@@ -1,1 +1,0 @@
-Run a Flask app: `python -m flask --app flaskr --debug run`
